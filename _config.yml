@@ -1,2 +1,6 @@
 theme: minima
 title: Sahifa Syed
+description: Writing on research, verification and running things well.
+
+minima:
+  social_links:
